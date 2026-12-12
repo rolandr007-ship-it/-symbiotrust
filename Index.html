@@ -1,1 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SymbioTrust — The AI That Makes Loans Safe & Fair</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #04080F;
+            color: #F1F5F9;
+            overflow-x: hidden;
+        }
+        .header-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-card {
+            background: rgba(10, 18, 36, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #FDE047 0%, #F59E0B 50%, #22D3EE 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-gold {
+            box-shadow: 0 0 30px rgba(245, 158, 11, 0.2);
+        }
+        .pulse-glow {
+            animation: pulseGlow 3s ease-in-out infinite;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); opacity: 0.8; filter: blur(1px); }
+            50% { transform: scale(1.04); opacity: 1; filter: blur(0px); }
+        }
+    </style>
+</head>
+<body class="relative min-h-screen">
+
+    <!-- Top Investor Notice -->
+    <div class="bg-gradient-to-r from-amber-600/90 to-amber-900/90 border-b border-amber-500/30 text-white py-2 px-4 text-center text-xs font-semibold flex flex-wrap items-center justify-center gap-x-4 gap-y-1 z-50 relative">
+        <span class="bg-amber-400 text-slate-950 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">INVESTOR PRESENTATION</span>
+        <span>Simple 5-Slide Pitch + Live Simulation • Open to Pre-Seed Partners</span>
+        <a href="#pitch-section" class="underline hover:text-amber-200 transition font-bold">Go directly to 5-Slide Pitch ↓</a>
+    </div>
+
+    <!-- Background Glow -->
+    <div class="absolute top-10 left-1/4 w-[500px] h-[500px] bg-yellow-500/10 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/3 right-1/4 w-[600px] h-[600px] bg-cyan-500/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 w-full glass-card border-b border-slate-800/60 py-4 px-6 md:px-16">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-yellow-400 flex items-center justify-center shadow-lg shadow-amber-500/20">
+                    <span class="text-slate-950 font-extrabold text-lg">🌱</span>
+                </div>
+                <div>
+                    <h1 class="header-font text-xl font-bold tracking-tight text-white flex items-center gap-1.5">
+                        SymbioTrust <span class="text-[9px] uppercase tracking-widest bg-amber-500/20 text-amber-400 px-2 py-0.5 rounded font-mono">REGENERATIVE AI</span>
+                    </h1>
+                </div>
+            </div>
+
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#pitch-section" class="hover:text-amber-400 transition font-bold text-amber-400">★ 5-Slide Pitch</a>
+                <a href="#demo-simulator" class="hover:text-amber-400 transition">Interactive Simulator</a>
+                <a href="#how-it-works" class="hover:text-amber-400 transition">How It Works</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="#pitch-section" class="bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 font-bold px-5 py-2.5 rounded-full text-sm transition shadow-lg shadow-amber-500/20 hover:scale-105 duration-200">
+                    Open Investor Pitch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 md:px-16 pt-12 pb-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/80 border border-amber-500/20 text-xs font-semibold text-amber-400">
+                <span class="flex h-2 w-2 rounded-full bg-amber-400 animate-pulse"></span>
+                The Loan AI That Thinks Like a Living Ecosystem
+            </div>
+
+            <h1 class="header-font text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white">
+                Loans shouldn't be a trap. They should be a <span class="gradient-text">garden</span>.
+            </h1>
+
+            <p class="text-slate-400 text-lg leading-relaxed max-w-2xl">
+                Traditional banks punish people with fees and credit damage when life gets hard. 
+                <strong>SymbioTrust</strong> uses AI to create fair, flexible loans that pause during emergencies and help people grow.
+            </p>
+
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a href="#pitch-section" class="bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 font-bold px-8 py-4 rounded-xl transition glow-gold flex items-center justify-center gap-2 hover:scale-[1.02]">
+                    ★ Show 5-Slide Pitch <span>→</span>
+                </a>
+                <a href="#demo-simulator" class="border border-slate-700 bg-slate-950/40 hover:bg-slate-900 text-slate-200 font-semibold px-8 py-4 rounded-xl transition">
+                    Test the Live Simulator
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5">
+            <div class="glass-card p-6 rounded-2xl border border-slate-800 text-center relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-b from-amber-500/5 to-transparent"></div>
+                <span class="text-xs font-bold text-amber-400 uppercase font-mono">OUR IMPACT AT A GLANCE</span>
+                <h3 class="header-font text-xl font-bold text-white mt-2 mb-4">Why This Matters</h3>
+                
+                <div class="space-y-3.5 text-left text-sm">
+                    <div class="p-3 rounded-lg bg-slate-950/60 border border-slate-800 flex gap-3">
+                        <span class="text-xl">🛡️</span>
+                        <div>
+                            <strong class="text-amber-400 block">No Debt Traps</strong>
+                            <span class="text-xs text-slate-400">Emergency mode freezes interest to 0% if life gets tough.</span>
+                        </div>
+                    </div>
+                    <div class="p-3 rounded-lg bg-slate-950/60 border border-slate-800 flex gap-3">
+                        <span class="text-xl">🤝</span>
+                        <div>
+                            <strong class="text-cyan-400 block">No Credit Score Needed</strong>
+                            <span class="text-xs text-slate-400">We check community trust and reputation, not just past debt.</span>
+                        </div>
+                    </div>
+                    <div class="p-3 rounded-lg bg-slate-950/60 border border-slate-800 flex gap-3">
+                        <span class="text-xl">🌱</span>
+                        <div>
+                            <strong class="text-emerald-400 block">Pay with Value, Not Just Cash</strong>
+                            <span class="text-xs text-slate-400">Repay partly through local community work or mentoring.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: 5-SLIDE PITCH DECK -->
+    <section id="pitch-section" class="max-w-5xl mx-auto px-6 py-12 scroll-mt-24">
+        <div class="text-center mb-8">
+            <span class="bg-amber-500/10 text-amber-400 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">INVESTOR PRESENTATION</span>
+            <h2 class="header-font text-3xl font-bold text-white mt-2">5-Slide Pitch: SymbioTrust</h2>
+            <p class="text-slate-400 text-sm mt-1">Simple, plain-English presentation for potential investors. Use the buttons below to flip through slides.</p>
+        </div>
+
+        <!-- Slide Container -->
+        <div class="glass-card rounded-3xl p-8 border border-amber-500/30 relative min-h-[420px] flex flex-col justify-between">
+            
+            <!-- Slide Navigation Dots & Header -->
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-widest" id="slide-number">Slide 1 of 5</span>
+                <div class="flex gap-2">
+                    <span id="dot-1" class="w-3 h-3 rounded-full bg-amber-400"></span>
+                    <span id="dot-2" class="w-3 h-3 rounded-full bg-slate-700"></span>
+                    <span id="dot-3" class="w-3 h-3 rounded-full bg-slate-700"></span>
+                    <span id="dot-4" class="w-3 h-3 rounded-full bg-slate-700"></span>
+                    <span id="dot-5" class="w-3 h-3 rounded-full bg-slate-700"></span>
+                </div>
+            </div>
+
+            <!-- Slide Content Area -->
+            <div id="slide-content" class="flex-grow flex flex-col justify-center">
+                <!-- Content injected by JS -->
+            </div>
+
+            <!-- Controls -->
+            <div class="flex items-center justify-between border-t border-slate-800 pt-6 mt-6">
+                <button onclick="prevSlide()" id="prev-btn" class="px-4 py-2.5 rounded-lg border border-slate-700 text-slate-400 hover:text-white hover:border-slate-500 disabled:opacity-30 disabled:pointer-events-none transition text-sm font-semibold">
+                    ← Previous
+                </button>
+                <button onclick="nextSlide()" id="next-btn" class="px-6 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold transition text-sm">
+                    Next Slide →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: LIVE SIMULATOR -->
+    <section id="demo-simulator" class="max-w-7xl mx-auto px-6 md:px-16 py-12 scroll-mt-24">
+        <div class="glass-card rounded-3xl p-8 border border-slate-800">
+            <div class="max-w-2xl mb-8">
+                <h2 class="header-font text-2xl md:text-3xl font-bold text-white">Test Simulator: Watch the AI Save a Loan</h2>
+                <p class="text-slate-400 text-sm mt-1">Pick an emergency scenario below to see how our AI protects the loan compared to a regular bank.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Controls -->
+                <div class="lg:col-span-5 space-y-6 bg-slate-950/50 p-6 rounded-2xl border border-slate-800">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">1. Choose Seed Loan Amount</label>
+                        <div class="flex items-center gap-3">
+                            <input type="range" id="loan-slider" min="2000" max="25000" step="1000" value="10000" oninput="updateSimulation()" class="w-full accent-amber-500">
+                            <span id="loan-amount-display" class="header-font text-xl font-extrabold text-amber-400 w-24 text-right">$10,000</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">2. Simulate What Happens When Life Hits:</label>
+                        <div class="grid grid-cols-2 gap-3 mt-1">
+                            <button onclick="setScenario('normal')" id="scenario-normal" class="p-3 rounded-xl bg-amber-500/10 border border-amber-500/50 text-left transition hover:bg-amber-500/20">
+                                <span class="text-xs font-bold text-amber-300 block">Everything is Good</span>
+                                <span class="text-[10px] text-slate-400 mt-1 block">Normal payments</span>
+                            </button>
+                            <button onclick="setScenario('crisis')" id="scenario-crisis" class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-left transition hover:bg-red-950/40 hover:border-red-500/50">
+                                <span class="text-xs font-bold text-red-400 block">Unexpected Crisis ⚠️</span>
+                                <span class="text-[10px] text-slate-400 mt-1 block">Sick / Lost job</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outputs -->
+                <div class="lg:col-span-7 bg-slate-950/80 rounded-2xl border border-slate-800 p-6 flex flex-col justify-between">
+                    <div class="relative w-full h-36 flex items-center justify-center bg-slate-900/40 rounded-xl border border-slate-800 overflow-hidden">
+                        <div id="orb-core" class="absolute w-12 h-12 rounded-full bg-amber-500/20 blur-xl pulse-glow"></div>
+                        <div class="z-10 text-center">
+                            <span id="orb-emoji" class="text-3xl block">🌱</span>
+                            <span id="orb-mode" class="text-xs font-mono text-amber-400 uppercase font-bold mt-1 block">AI STATUS: GENERATIVE GROWTH</span>
+                            <span id="orb-detail" class="text-[10px] text-slate-400 block">Ecosystem Healthy • 0 Penalties</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 mt-4">
+                        <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                            <div class="text-[10px] text-slate-400 uppercase font-bold">Traditional Bank</div>
+                            <div class="text-sm font-bold text-red-400 mt-0.5" id="bank-payment">$950 / month</div>
+                            <div class="text-[10px] text-slate-400" id="bank-status">Missed? Fees + damaged credit score.</div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-amber-500/5 border border-amber-500/30">
+                            <div class="text-[10px] text-amber-400 uppercase font-bold">SymbioTrust AI</div>
+                            <div class="text-sm font-bold text-emerald-400 mt-0.5" id="symbio-payment">$650 cash + $200 Community Work</div>
+                            <div class="text-[10px] text-slate-300" id="symbio-status">Adaptive: Pauses in emergencies.</div>
+                        </div>
+                    </div>
+
+                    <div id="audit-text" class="mt-4 p-3 rounded-xl bg-slate-900 border border-amber-500/20 text-xs text-slate-300 font-mono">
+                        🤖 AI Status: Safe loan mode. Everything running smoothly.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/60 py-8 px-6 text-center text-xs text-slate-500">
+        <p>© 2027 SymbioTrust. Confidential Investor Prototype. Designed with care and community trust.</p>
+    </footer>
+
+    <!-- Slide & Simulation Logic -->
+    <script>
+        const slides = [
+            {
+                title: "Slide 1: The Problem",
+                subtitle: "Regular loans destroy people when life gets hard.",
+                icon: "💔",
+                points: [
+                    "<strong>1.4 Billion People</strong> have no credit score and cannot get fair loans.",
+                    "<strong>Traditional loans are traps:</strong> If a borrower gets sick or loses a job, banks add late fees, destroy credit, and push them into bankruptcy.",
+                    "<strong>When borrowers fail, investors lose:</strong> Traditional lenders write off billions in unpaid debts because the system is inflexible."
+                ],
+                badge: "THE BROKEN TRADITIONAL SYSTEM"
+            },
+            {
+                title: "Slide 2: Our Solution (SymbioTrust)",
+                subtitle: "The AI that treats loans like a living ecosystem.",
+                icon: "🌱",
+                points: [
+                    "<strong>No Credit Score Needed:</strong> We look at reputation and community trust nodes, not arbitrary debt history.",
+                    "<strong>Metamorphosis Mode:</strong> If a borrower hits an emergency, the AI pauses interest, stops cash demands, and protects them.",
+                    "<strong>Repay with Value:</strong> Borrowers can repay partly in cash and partly by doing local community work or mentoring."
+                ],
+                badge: "WHAT WE BUILT"
+            },
+            {
+                title: "Slide 3: How It Works",
+                subtitle: "Simple, gentle, and transparent for everyday people.",
+                icon: "🔄",
+                points: [
+                    "<strong>1. Planting the Seed:</strong> A borrower gets capital to start a small business or survive.",
+                    "<strong>2. Dynamic Adjustments:</strong> The AI monitors their life cycle. If an emergency strikes, the borrower taps 'Pause' without penalty.",
+                    "<strong>3. Community Circle:</strong> While paused, the borrower contributes skills locally until they recover and resume cash payments."
+                ],
+                badge: "THE USER EXPERIENCE"
+            },
+            {
+                title: "Slide 4: Why Investors Make Money",
+                subtitle: "Lower defaults mean higher, safer returns.",
+                icon: "📈",
+                points: [
+                    "<strong>Nearly 0% Written-off Defaults:</strong> Instead of defaulting and losing money, the borrower is preserved through the emergency and returns to paying later.",
+                    "<strong>Partnership Model:</strong> We sell our AI software to local credit unions and community banks who want to lend safely.",
+                    "<strong>Circular Economy:</strong> Local businesses succeed and stay in our ecosystem, generating steady, low-risk returns."
+                ],
+                badge: "BUSINESS & MONEY LOGIC"
+            },
+            {
+                title: "Slide 5: The Next Step",
+                subtitle: "Building the first 100-person community test.",
+                icon: "🚀",
+                points: [
+                    "<strong>Phase 1 Goal:</strong> Run a small pilot with 100 local entrepreneurs and gig workers.",
+                    "<strong>What We Prove:</strong> That zero-penalty adaptive loans reduce unpaid losses by over 70%.",
+                    "<strong>The Ask:</strong> Looking for pre-seed investors who want to transform the future of finance."
+                ],
+                badge: "THE OPPORTUNITY"
+            }
+        ];
+
+        let currentSlideIndex = 0;
+
+        function renderSlide() {
+            const slide = slides[currentSlideIndex];
+            const content = document.getElementById('slide-content');
+            
+            document.getElementById('slide-number').innerText = `Slide ${currentSlideIndex + 1} of 5`;
+            
+            // Update dots
+            for (let i = 1; i <= 5; i++) {
+                const dot = document.getElementById(`dot-${i}`);
+                if (i === currentSlideIndex + 1) {
+                    dot.className = "w-3 h-3 rounded-full bg-amber-400";
+                } else {
+                    dot.className = "w-3 h-3 rounded-full bg-slate-700";
+                }
+            }
+
+            // Render content HTML
+            content.innerHTML = `
+                <div class="space-y-4 animate-fade-in">
+                    <span class="bg-amber-500/10 text-amber-400 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded font-mono">${slide.badge}</span>
+                    <div class="flex items-center gap-3 mt-1">
+                        <span class="text-3xl">${slide.icon}</span>
+                        <h3 class="header-font text-xl md:text-2xl font-bold text-white">${slide.title}</h3>
+                    </div>
+                    <p class="text-slate-300 text-sm italic">${slide.subtitle}</p>
+                    <ul class="space-y-3.5 mt-4">
+                        ${slide.points.map(pt => `
+                            <li class="flex items-start gap-2.5 text-sm text-slate-300 leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800/60">
+                                <span class="text-amber-400 mt-0.5">✔</span>
+                                <div>${pt}</div>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </div>
+            `;
+
+            // Button states
+            document.getElementById('prev-btn').disabled = currentSlideIndex === 0;
+            document.getElementById('next-btn').innerText = currentSlideIndex === 4 ? "Restart Presentation" : "Next Slide →";
+        }
+
+        function nextSlide() {
+            if (currentSlideIndex === 4) {
+                currentSlideIndex = 0;
+            } else {
+                currentSlideIndex++;
+            }
+            renderSlide();
+        }
+
+        function prevSlide() {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                renderSlide();
+            }
+        }
+
+        // Simulator Logic
+        function updateSimulation() {
+            const amount = parseInt(document.getElementById('loan-slider').value);
+            document.getElementById('loan-amount-display').innerText = '$' + amount.toLocaleString();
+
+            const bankMo = Math.round((amount * 1.09) / 12);
+            const symbioCash = Math.round((amount * 0.70) / 12);
+            const symbioValue = Math.round((amount * 0.25) / 12);
+
+            document.getElementById('bank-payment').innerText = '$' + bankMo + ' / month';
+            document.getElementById('symbio-payment').innerText = '$' + symbioCash + ' cash + $' + symbioValue + ' value-weave';
+
+            if (document.getElementById('scenario-normal').classList.contains('bg-amber-500/10')) {
+                document.getElementById('audit-text').innerText = `🤖 AI Status: Everything healthy. Borrower making standard repayments on their $${amount.toLocaleString()} seed loan.`;
+            }
+        }
+
+        function setScenario(type) {
+            const btnNormal = document.getElementById('scenario-normal');
+            const btnCrisis = document.getElementById('scenario-crisis');
+            const orbCore = document.getElementById('orb-core');
+            const orbEmoji = document.getElementById('orb-emoji');
+            const orbMode = document.getElementById('orb-mode');
+            const orbDetail = document.getElementById('orb-detail');
+            const auditText = document.getElementById('audit-text');
+            const bankStatus = document.getElementById('bank-status');
+            const symbioStatus = document.getElementById('symbio-status');
+
+            if (type === 'crisis') {
+                btnCrisis.className = "p-3 rounded-xl bg-red-500/20 border border-red-500 text-left transition";
+                btnNormal.className = "p-3 rounded-xl bg-slate-900 border border-slate-800 text-left transition hover:bg-slate-800";
+                
+                orbCore.className = "absolute w-12 h-12 rounded-full bg-red-500/30 blur-xl pulse-glow";
+                orbEmoji.innerText = "🛡️";
+                orbMode.innerText = "AI STATUS: METAMORPHOSIS BUFFER ACTIVE";
+                orbMode.className = "text-xs font-mono text-red-400 uppercase font-bold mt-1 block";
+                orbDetail.innerText = "Cash payments paused • 0% interest • Community support on";
+
+                bankStatus.innerHTML = `⚠️ <span class="text-red-400 font-bold">DEFAULT:</span> Fees added, credit score damaged.`;
+                symbioStatus.innerHTML = `✨ <span class="text-emerald-400 font-bold">PAUSED:</span> Metamorphosis on. Borrowers help community while recovering.`;
+                auditText.innerHTML = `🤖 <span class="text-red-400 font-bold">CRISIS DETECTED:</span> AI paused payments. Capital protected without punishing borrower.`;
+            } else {
+                btnNormal.className = "p-3 rounded-xl bg-amber-500/10 border border-amber-500/50 text-left transition hover:bg-amber-500/20";
+                btnCrisis.className = "p-3 rounded-xl bg-slate-900 border border-slate-800 text-left transition hover:bg-red-950/40 hover:border-red-500/50";
+                
+                orbCore.className = "absolute w-12 h-12 rounded-full bg-amber-500/20 blur-xl pulse-glow";
+                orbEmoji.innerText = "🌱";
+                orbMode.innerText = "AI STATUS: GENERATIVE GROWTH";
+                orbMode.className = "text-xs font-mono text-amber-400 uppercase font-bold mt-1 block";
+                orbDetail.innerText = "Ecosystem Healthy • 0 Penalties";
+
+                bankStatus.innerText = "Missed? Fees + damaged credit score.";
+                symbioStatus.innerText = "Adaptive: Pauses in emergencies.";
+                updateSimulation();
+            }
+        }
+
+        // Initialize
+        renderSlide();
+        updateSimulation();
+    </script>
+</body>
+</html>
 
