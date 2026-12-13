@@ -22,18 +22,23 @@
         }
     </style>
 </head>
-<body class="min-h-screen selection:bg-amber-500/30 selection:text-amber-200">
+<body class="min-h-screen selection:bg-amber-500/30 selection:text-amber-200 flex flex-col">
 
     <!-- Top SaaS & Acquisition Navigation Bar -->
     <div class="sticky top-0 z-40 bg-slate-950/95 border-b border-slate-800 backdrop-blur-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs">
-            <div class="flex items-center gap-3">
-                <a href="#" class="flex items-center gap-2 font-display font-bold text-white text-sm">
+            <div class="flex flex-wrap items-center gap-2">
+                <a href="#" class="inline-flex items-center gap-2 font-display font-bold text-white text-sm whitespace-nowrap shrink-0">
                     <span>🌱</span>
                     <span>SymbioTrust</span>
-                    <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">SaaS + IP For Sale</span>
                 </a>
-                <span class="text-slate-700 hidden md:inline">|</span>
+                <span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 whitespace-nowrap shrink-0">
+                    SaaS + IP For Sale
+                </span>
+                <span class="font-mono text-[10px] px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 whitespace-nowrap shrink-0">
+                    Active Build • In Progress
+                </span>
+                <span class="text-slate-700 hidden lg:inline">|</span>
                 <select id="workspace-select" onchange="switchWorkspace()" class="bg-slate-900 border border-slate-700 text-slate-200 rounded-lg px-2.5 py-1 text-xs font-mono focus:outline-none focus:border-amber-400">
                     <option value="Community Micro-Fund">Community Micro-Fund</option>
                     <option value="Employer Emergency Relief">Employer Emergency Relief</option>
@@ -42,42 +47,56 @@
             </div>
 
             <div class="flex flex-wrap items-center gap-2">
-                <button onclick="switchTab('dashboard')" id="tab-btn-dashboard" class="px-3 py-1.5 rounded-lg font-semibold bg-amber-500 text-slate-950 transition">Admin Console</button>
-                <button onclick="switchTab('borrower')" id="tab-btn-borrower" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition">📱 Borrower App</button>
-                <button onclick="switchTab('protocol')" id="tab-btn-protocol" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition">How It Works</button>
-                <button onclick="switchTab('billing')" id="tab-btn-billing" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition">PayPal & Plans</button>
-                <button onclick="switchTab('acquire')" id="tab-btn-acquire" class="px-3 py-1.5 rounded-lg font-semibold bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 border border-emerald-500/40 transition">🤝 Buy Business / IP</button>
-                <button onclick="openCloudModal()" id="cloud-status-btn" class="px-3 py-1.5 rounded-lg font-mono text-[11px] bg-slate-900 text-cyan-400 border border-cyan-500/30 hover:bg-slate-800 transition">
+                <button onclick="switchTab('dashboard')" id="tab-btn-dashboard" class="px-3 py-1.5 rounded-lg font-semibold bg-amber-500 text-slate-950 whitespace-nowrap transition">Admin Console</button>
+                <button onclick="switchTab('borrower')" id="tab-btn-borrower" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 whitespace-nowrap transition">📱 Borrower App</button>
+                <button onclick="switchTab('protocol')" id="tab-btn-protocol" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 whitespace-nowrap transition">How It Works</button>
+                <button onclick="switchTab('billing')" id="tab-btn-billing" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 whitespace-nowrap transition">PayPal & Plans</button>
+                <button onclick="switchTab('acquire')" id="tab-btn-acquire" class="px-3 py-1.5 rounded-lg font-semibold bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 border border-emerald-500/40 whitespace-nowrap transition">🤝 Buy Business / IP</button>
+                <button onclick="openCloudModal()" id="cloud-status-btn" class="px-3 py-1.5 rounded-lg font-mono text-[11px] bg-slate-900 text-cyan-400 border border-cyan-500/30 hover:bg-slate-800 whitespace-nowrap transition">
                     ☁️ Local Mode
                 </button>
             </div>
         </div>
     </div>
 
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+    <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-8 space-y-6 flex-1">
 
-        <!-- Dual-Path Banner (SaaS + Investor Acquisition) -->
+        <!-- Dual-Path Banner (SaaS + Investor Acquisition + Garden Slogan + In-Progress Status + Visible Email) -->
         <div class="glass rounded-2xl p-5 sm:p-6 border border-slate-800 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-            <div>
+            <div class="space-y-1.5">
                 <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-amber-400 uppercase tracking-wider">
-                    <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
-                    <span id="active-workspace-label">Community Micro-Fund</span> • Non-Custodial Software & Available for Acquisition
+                    <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+                    <span>Project in Active Development • Ongoing Build</span>
+                    <span class="text-slate-600">•</span>
+                    <span id="active-workspace-label" class="text-emerald-400">Community Micro-Fund</span>
                 </div>
-                <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1">
+                <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white">
                     Adaptive Loan & Metamorphosis Console
                 </h1>
-                <p class="text-xs sm:text-sm text-slate-400 mt-1">
-                    Organizations can subscribe monthly via PayPal to run their own loan programs—or strategic investors can acquire the entire SymbioTrust AI business, domain, and IP outright.
+                <p class="text-sm sm:text-base font-semibold text-emerald-300">
+                    🌱 "A loan should grow like a garden—not trap you like debt."
                 </p>
+                <p class="text-xs sm:text-sm text-slate-400">
+                    This project is actively being built and improved. Organizations can explore the SaaS workflow and PayPal plans—and investors can inquire about acquiring the full business, domain, and IP.
+                </p>
+                <div class="pt-1 flex flex-wrap items-center gap-2 text-xs">
+                    <span class="text-slate-400">Direct Founder & Acquisition Contact:</span>
+                    <a href="mailto:founder@symbiotrustai.com" class="font-mono font-bold text-cyan-400 hover:text-cyan-300 underline">
+                        founder@symbiotrustai.com
+                    </a>
+                    <button onclick="copyFounderEmail()" id="copy-email-btn" class="px-2 py-0.5 rounded bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 font-mono text-[11px] transition">
+                        Copy
+                    </button>
+                </div>
             </div>
-            <div class="flex flex-wrap items-center gap-2.5">
-                <button onclick="switchTab('acquire')" class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/40 font-bold text-xs transition">
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                <button onclick="switchTab('acquire')" class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/40 font-bold text-xs whitespace-nowrap transition">
                     🤝 Investor Buyout Inquiry
                 </button>
-                <button onclick="exportCSV()" class="px-3.5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-xs transition">
+                <button onclick="exportCSV()" class="px-3.5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-xs whitespace-nowrap transition">
                     ↓ Export CSV
                 </button>
-                <button onclick="openModal()" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm transition shadow-lg shadow-emerald-500/10">
+                <button onclick="openModal()" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm whitespace-nowrap transition shadow-lg shadow-emerald-500/10">
                     + New Loan Contract
                 </button>
             </div>
@@ -269,7 +288,6 @@
 
         <!-- TAB 4: PAYPAL BILLING & PLANS -->
         <div id="view-billing" class="hidden space-y-6">
-            <!-- Clear Explanation Box for Organizations & Buyers -->
             <div class="glass rounded-2xl p-6 border border-cyan-500/30 bg-cyan-500/[0.03] space-y-3">
                 <span class="text-xs font-mono text-cyan-400 uppercase font-bold">How SymbioTrust Works for Organizations & Buyers</span>
                 <h2 class="font-display text-xl font-bold text-white">Rent the Software Monthly — Or Acquire the Entire Business</h2>
@@ -312,7 +330,7 @@
                     <div class="space-y-2">
                         <span class="text-xs font-mono text-amber-400">GROWTH ORGANIZATION (SAAS)</span>
                         <div class="font-display text-2xl font-bold text-white">$199<span class="text-xs text-slate-400 font-normal">/mo</span></div>
-                        <p class="text-xs text-slate-300">Up to 500 contracts, borrower self-service mobile portal, multi-workspace support, REST API.</p>
+                        <p class="text-xs text-slate-300">Up to 500 contracts, borrower self-service mobile portal, multi-workspace support, CSV reporting.</p>
                     </div>
                     <button onclick="checkoutWithPayPal('Growth Organization', '199.00')" class="w-full py-2.5 rounded-xl bg-[#FFC439] hover:bg-[#f5b828] text-slate-950 text-xs font-extrabold transition">
                         Subscribe $199/mo via PayPal
@@ -331,18 +349,15 @@
                 </div>
             </div>
 
-            <div class="glass rounded-2xl p-6 border border-slate-800 space-y-3">
-                <div class="flex items-center justify-between">
-                    <h3 class="font-display text-base font-bold text-white">PayPal Webhook & Subscription Event Payload</h3>
-                    <span id="plan-status-badge" class="text-xs font-mono text-emerald-400">Active: Growth Organization ($199.00/mo)</span>
+            <div class="glass rounded-2xl p-6 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="space-y-1">
+                    <span class="text-xs font-mono text-emerald-400 uppercase font-bold">● Billing Verification Summary</span>
+                    <div id="plan-status-badge" class="text-sm font-bold text-white">Active Plan: Growth Organization ($199.00/mo)</div>
+                    <p id="plan-receipt-meta" class="text-xs text-slate-400">Provider: PayPal SaaS Billing • Status: Verified Active • Reference: PP-DEMO-2026</p>
                 </div>
-                <pre id="paypal-webhook-preview" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-cyan-300 overflow-x-auto">{
-  "event_type": "BILLING.SUBSCRIPTION.ACTIVATED",
-  "provider": "paypal",
-  "plan": "Growth Organization",
-  "amount_usd": "199.00",
-  "status": "ACTIVE"
-}</pre>
+                <div class="text-xs text-slate-400">
+                    Questions about enterprise billing? Email <a href="mailto:founder@symbiotrustai.com" class="text-cyan-400 underline font-mono">founder@symbiotrustai.com</a>
+                </div>
             </div>
         </div>
 
@@ -354,16 +369,15 @@
                         <span class="text-xs font-mono text-emerald-400 uppercase font-bold">Strategic Acquisition Opportunity</span>
                         <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1">Acquire SymbioTrust AI (100% IP & SaaS Ownership)</h2>
                         <p class="text-xs sm:text-sm text-slate-300 mt-2 max-w-3xl">
-                            SymbioTrust AI is available for complete buyout by fintech founders, venture studios, credit unions, or impact investors looking for an adaptive lending SaaS brand and proprietary Metamorphosis pause architecture.
+                            SymbioTrust AI is in active development and available for complete buyout by fintech founders, venture studios, credit unions, or impact investors looking for an adaptive lending SaaS brand and proprietary Metamorphosis pause architecture.
                         </p>
                     </div>
-                    <div class="px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono shrink-0">
-                        <div class="text-slate-400">Deal Structure</div>
-                        <div class="text-emerald-400 font-bold text-sm mt-0.5">100% Asset & IP Buyout</div>
+                    <div class="px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono shrink-0 space-y-1">
+                        <div class="text-slate-400">Direct Acquisition Desk</div>
+                        <a href="mailto:founder@symbiotrustai.com" class="text-emerald-400 font-bold block hover:underline">founder@symbiotrustai.com</a>
                     </div>
                 </div>
 
-                <!-- 6 Included Acquisition Assets -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
                     <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-1.5">
                         <span class="font-mono text-amber-400 font-bold">01 • PREMIUM DOMAIN</span>
@@ -377,14 +391,16 @@
                     </div>
                     <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-1.5">
                         <span class="font-mono text-emerald-400 font-bold">03 • WORKING SAAS CODEBASE</span>
-                        <div class="text-white font-bold text-sm">Admin + Borrower Portal + API</div>
+                        <div class="text-white font-bold text-sm">Admin + Borrower Portal + Cloud Sync</div>
                         <p class="text-slate-400">Complete frontend SaaS console, mobile borrower preview, PayPal billing flow, and Supabase schema.</p>
                     </div>
                 </div>
 
-                <!-- Investor Inquiry Form -->
                 <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800 space-y-4">
-                    <h3 class="font-display text-lg font-bold text-white">Submit an Acquisition or Partnership Inquiry</h3>
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="font-display text-lg font-bold text-white">Submit an Acquisition or NDA Request</h3>
+                        <span class="text-xs text-slate-400">Or email directly: <a href="mailto:founder@symbiotrustai.com" class="text-cyan-400 font-mono underline">founder@symbiotrustai.com</a></span>
+                    </div>
                     <form onsubmit="submitAcquisitionInquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                         <div>
                             <label class="block font-mono text-slate-400 uppercase mb-1">Your Name / Firm</label>
@@ -413,7 +429,7 @@
                         <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-3">
                             <span id="acq-status" class="text-emerald-400 font-mono"></span>
                             <button type="submit" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition">
-                                Send Acquisition Inquiry →
+                                Send Inquiry to founder@symbiotrustai.com →
                             </button>
                         </div>
                     </form>
@@ -422,6 +438,17 @@
         </div>
 
     </main>
+
+    <!-- Footer with Direct Contact -->
+    <footer class="border-t border-slate-900 bg-slate-950/90 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+            <div>© 2026 SymbioTrust AI™ • Active Build • Non-Custodial Adaptive Lending SaaS & IP</div>
+            <div>
+                Founder & Acquisition Inquiries:
+                <a href="mailto:founder@symbiotrustai.com" class="font-mono text-cyan-400 hover:underline font-semibold">founder@symbiotrustai.com</a>
+            </div>
+        </div>
+    </footer>
 
     <!-- NEW LOAN MODAL -->
     <div id="loan-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
@@ -526,12 +553,19 @@
 
         let loans = JSON.parse(localStorage.getItem("symbio_loans_v2")) || JSON.parse(JSON.stringify(DEFAULT_LOANS));
         let logs = [
-            "System initialized in Dual-Track Mode (SaaS + Acquisition Ready).",
+            "System initialized in Dual-Track Mode (Active Build • SaaS + Acquisition Ready).",
             "Marcus T. placed in Metamorphosis Freeze (0.0% interest)."
         ];
         let simMode = "normal";
         let supabaseClient = null;
         let pendingPayPalOrder = { plan: "Growth Organization", amount: "199.00" };
+
+        function copyFounderEmail() {
+            navigator.clipboard.writeText("founder@symbiotrustai.com");
+            const btn = document.getElementById("copy-email-btn");
+            btn.innerText = "Copied!";
+            setTimeout(() => { btn.innerText = "Copy"; }, 2000);
+        }
 
         function initPayPalFromStorage() {
             const savedId = localStorage.getItem("symbio_pp_client_id");
@@ -574,15 +608,9 @@
             document.getElementById("paypal-sub-summary").innerText =
                 `Current Tier: ${plan} ($${amount}/mo) • Status: ACTIVE • Ref: ${txId}`;
             document.getElementById("plan-status-badge").innerText =
-                `Active: ${plan} ($${amount})`;
-            document.getElementById("paypal-webhook-preview").innerText = JSON.stringify({
-                event_type: "BILLING.SUBSCRIPTION.ACTIVATED",
-                provider: "paypal",
-                subscription_id: txId,
-                plan: plan,
-                amount_usd: amount,
-                status: "ACTIVE"
-            }, null, 2);
+                `Active Plan: ${plan} ($${amount}/mo)`;
+            document.getElementById("plan-receipt-meta").innerText =
+                `Provider: PayPal SaaS Billing • Status: Verified Active • Reference: ${txId}`;
         }
 
         function confirmPayPalSubscription() {
@@ -607,7 +635,7 @@
                 `Name / Firm: ${name}\nEmail: ${email}\nInquiry Type: ${type}\nIndicative Range: ${offer}\n\nNotes:\n${notes}`
             );
 
-            document.getElementById("acq-status").innerText = "✓ Opening your email client to send inquiry...";
+            document.getElementById("acq-status").innerText = "✓ Opening email to founder@symbiotrustai.com...";
             addLog(`Acquisition inquiry prepared from ${name} (${type}).`);
             window.location.href = `mailto:founder@symbiotrustai.com?subject=${subject}&body=${body}`;
         }
@@ -628,10 +656,10 @@
             const btn = document.getElementById("cloud-status-btn");
             if (connected) {
                 btn.innerText = "☁️ Cloud Synced";
-                btn.className = "px-3 py-1.5 rounded-lg font-mono text-[11px] bg-emerald-500/15 text-emerald-400 border border-emerald-500/40 transition";
+                btn.className = "px-3 py-1.5 rounded-lg font-mono text-[11px] bg-emerald-500/15 text-emerald-400 border border-emerald-500/40 whitespace-nowrap transition";
             } else {
                 btn.innerText = "☁️ Local Mode";
-                btn.className = "px-3 py-1.5 rounded-lg font-mono text-[11px] bg-slate-900 text-cyan-400 border border-cyan-500/30 hover:bg-slate-800 transition";
+                btn.className = "px-3 py-1.5 rounded-lg font-mono text-[11px] bg-slate-900 text-cyan-400 border border-cyan-500/30 hover:bg-slate-800 whitespace-nowrap transition";
             }
         }
 
@@ -703,12 +731,12 @@
                 const btn = document.getElementById("tab-btn-" + t);
                 if (t === "acquire") {
                     btn.className = t === tab
-                        ? "px-3 py-1.5 rounded-lg font-bold bg-emerald-500 text-slate-950 transition"
-                        : "px-3 py-1.5 rounded-lg font-semibold bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 border border-emerald-500/40 transition";
+                        ? "px-3 py-1.5 rounded-lg font-bold bg-emerald-500 text-slate-950 whitespace-nowrap transition"
+                        : "px-3 py-1.5 rounded-lg font-semibold bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 border border-emerald-500/40 whitespace-nowrap transition";
                 } else {
                     btn.className = t === tab
-                        ? "px-3 py-1.5 rounded-lg font-semibold bg-amber-500 text-slate-950 transition"
-                        : "px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition";
+                        ? "px-3 py-1.5 rounded-lg font-semibold bg-amber-500 text-slate-950 whitespace-nowrap transition"
+                        : "px-3 py-1.5 rounded-lg font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 whitespace-nowrap transition";
                 }
             });
             if (tab === "borrower") renderMobileApp();
