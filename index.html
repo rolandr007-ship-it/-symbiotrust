@@ -114,7 +114,7 @@
             </div>
         </div>
 
-        <!-- Plain-English Explanation, Why It Helps Banks, Examples, Metamorphosis & AI Roadmap -->
+        <!-- Plain-English Explanation, Why It Helps Banks, Examples, Metamorphosis, AI Roadmap & AI Helper -->
         <section aria-label="What is SymbioTrust AI" class="card-surface rounded-2xl p-6 sm:p-8 space-y-7">
             <div class="space-y-3">
                 <span class="text-xs sm:text-sm font-mono text-emerald-700 uppercase font-bold tracking-wider">
@@ -246,6 +246,74 @@
                             <li>• <strong class="text-slate-900">Plain-English AI Helper:</strong> Translates loan terms into simple everyday language and summarizes service logs for lenders.</li>
                             <li>• <strong class="text-slate-900">Human-in-the-Loop Safety:</strong> AI only recommends options—real people always approve final decisions.</li>
                         </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Plain-English AI Helper Box -->
+            <div class="p-5 sm:p-6 rounded-xl bg-gradient-to-br from-emerald-50/70 via-white to-sky-50/70 border border-emerald-200 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <span class="font-mono text-xs sm:text-sm text-emerald-700 uppercase font-bold block">
+                            💬 Interactive Q&A • Plain-English AI Helper
+                        </span>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-0.5">
+                            Have a Question About SymbioTrust AI? Ask Here
+                        </h3>
+                    </div>
+                    <span class="font-mono text-xs font-semibold px-3 py-1 rounded-full bg-white text-slate-700 border border-slate-200">
+                        Instant Answers • Plain English
+                    </span>
+                </div>
+
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                    Tap any quick question below—or type your own question about how pausing helps banks, how the software works, or how to acquire the business and domain.
+                </p>
+
+                <!-- Quick Question Chips -->
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="askPresetQuestion('How do banks and lenders benefit if interest pauses?')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-sky-50 text-slate-800 hover:text-sky-900 border border-slate-300 hover:border-sky-300 text-sm font-semibold transition text-left">
+                        🏦 How do banks benefit if interest pauses?
+                    </button>
+                    <button type="button" onclick="askPresetQuestion('What is included if I buy SymbioTrust AI?')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-emerald-50 text-slate-800 hover:text-emerald-900 border border-slate-300 hover:border-emerald-300 text-sm font-semibold transition text-left">
+                        🤝 What is included if I buy SymbioTrust AI?
+                    </button>
+                    <button type="button" onclick="askPresetQuestion('How does Metamorphosis Mode work?')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-amber-50 text-slate-800 hover:text-amber-900 border border-slate-300 hover:border-amber-300 text-sm font-semibold transition text-left">
+                        🦋 How does Metamorphosis Mode work?
+                    </button>
+                    <button type="button" onclick="askPresetQuestion('How does SymbioTrust make money?')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-sm font-semibold transition text-left">
+                        💳 How does SymbioTrust make money?
+                    </button>
+                    <button type="button" onclick="askPresetQuestion('How can credit unions use SymbioTrust AI?')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-sky-50 text-slate-800 hover:text-sky-900 border border-slate-300 hover:border-sky-300 text-sm font-semibold transition text-left">
+                        🏛️ How can credit unions use this?
+                    </button>
+                    <button type="button" onclick="askPresetQuestion('Why should impact investors care about SymbioTrust AI?')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-emerald-50 text-slate-800 hover:text-emerald-900 border border-slate-300 hover:border-emerald-300 text-sm font-semibold transition text-left">
+                        🌱 Why should impact investors care?
+                    </button>
+                </div>
+
+                <!-- Custom Question Input -->
+                <form onsubmit="handleHelperQuestion(event)" class="flex flex-col sm:flex-row gap-2.5">
+                    <input id="ai-helper-input" type="text" placeholder="Ask anything in plain English (e.g., Does SymbioTrust hold customer money?)" class="flex-1 bg-white border border-slate-300 rounded-xl px-4 py-3 text-base text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-600">
+                    <button type="submit" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm sm:text-base whitespace-nowrap transition">
+                        Ask Helper →
+                    </button>
+                </form>
+
+                <!-- Helper Answer Box -->
+                <div id="ai-helper-answer" class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 space-y-2.5 shadow-2xs">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-xs font-bold text-emerald-700 uppercase">🌱 SymbioTrust Plain-English Helper</span>
+                        <span id="ai-helper-topic" class="font-mono text-xs text-slate-500">Overview</span>
+                    </div>
+                    <p id="ai-helper-text" class="text-sm sm:text-base text-slate-800 leading-relaxed">
+                        <strong>In short:</strong> SymbioTrust AI helps community lenders, co-ops, and employers pause interest and cash payments during emergencies so borrowers don't get trapped by late fees—and lenders get paid back in full instead of losing money to defaults. Tap any question above or type your own!
+                    </p>
+                    <div class="pt-1 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 text-xs sm:text-sm text-slate-600">
+                        <span>Want to speak directly with the founder?</span>
+                        <a href="mailto:founder@symbiotrustai.com?subject=Question%20about%20SymbioTrust%20AI" class="font-mono font-bold text-sky-700 hover:underline">
+                            Email founder@symbiotrustai.com →
+                        </a>
                     </div>
                 </div>
             </div>
@@ -708,6 +776,100 @@
         let simMode = "normal";
         let supabaseClient = null;
         let pendingPayPalOrder = { plan: "Growth Organization", amount: "199.00" };
+
+        // Plain-English AI Helper Knowledge Base
+        const HELPER_KB = [
+            {
+                keywords: ["bank", "lender", "profit", "lose", "default", "bad loan", "interest", "smart"],
+                topic: "Why Pausing Helps Banks & Lenders",
+                answer: "When a lender pushes a struggling borrower with heavy late fees, the loan often goes into default—the borrower stops paying, collection costs pile up, and the lender loses money. A short, 0% emergency pause keeps the borrower in good standing so they recover and pay back the full balance once income stabilizes. Both sides win."
+            },
+            {
+                keywords: ["credit union", "union", "member", "co-op", "coop"],
+                topic: "How Credit Unions Can Use SymbioTrust AI",
+                answer: "Credit unions exist to serve members rather than trap them in penalty spirals. SymbioTrust AI gives credit unions and co-ops a simple way to offer temporary 0% emergency pauses and track community service credits during member hardships—helping keep members loyal, reduce delinquency write-offs, and protect community trust."
+            },
+            {
+                keywords: ["impact", "social", "mission", "esg", "community", "good"],
+                topic: "Why Impact Investors Care",
+                answer: "Impact investors look for financial tools that generate real social good while still making business sense. SymbioTrust AI protects everyday workers and small vendors from debt traps during emergencies—while lowering default losses for lenders through humane, structured recovery."
+            },
+            {
+                keywords: ["buy", "acquire", "acquisition", "sale", "sell", "ip", "domain", "own", "ownership", "investor"],
+                topic: "Full Business & IP Acquisition",
+                answer: "Buyers can acquire 100% ownership of SymbioTrust AI—including the exact-match domain (symbiotrustai.com), the working Admin & Borrower web codebase, PayPal subscription flow, Supabase database schema, and the Metamorphosis IP architecture. Click the '🤝 Buy Business / IP' tab or email founder@symbiotrustai.com."
+            },
+            {
+                keywords: ["metamorphosis", "pause", "freeze", "how does it work", "stage", "step"],
+                topic: "How Metamorphosis Mode Works",
+                answer: "Metamorphosis Mode lets a loan safely change shape during an emergency instead of breaking: (1) Interest drops to 0% and monthly cash due drops to $0 with zero late fees; (2) Borrowers can log community service hours ($25/hr credit) while recovering; (3) Normal monthly payments resume smoothly once life settles down."
+            },
+            {
+                keywords: ["money", "revenue", "price", "pricing", "plan", "subscription", "paypal", "saas", "cost"],
+                topic: "Business Model & SaaS Pricing",
+                answer: "SymbioTrust AI operates as B2B SaaS software: community micro-funds, co-ops, and employers subscribe for $49/mo (Community Circle) or $199/mo (Growth Organization) via PayPal to manage their borrower contracts—or strategic buyers can acquire the entire company and IP outright."
+            },
+            {
+                keywords: ["hold", "custody", "custodial", "license", "bank account", "funds", "regulation"],
+                topic: "Non-Custodial Software Architecture",
+                answer: "SymbioTrust AI is 100% non-custodial tracking and workflow software. It never holds, pools, or moves borrower money—lenders, co-ops, and employers keep full control of their own capital and simply use SymbioTrust to track balances, pauses, and community credits."
+            },
+            {
+                keywords: ["ai", "artificial", "roadmap", "future", "smart", "alert"],
+                topic: "AI Roadmap & Human Safety",
+                answer: "Today, SymbioTrust runs on clear, tested rules (instant 0% freeze, $25/hr service credit, mobile self-report). Next on the roadmap is an AI layer that spots early cash-flow drops before a missed payment and suggests gentle restart schedules—while real people always approve final decisions."
+            },
+            {
+                keywords: ["community", "hour", "volunteer", "credit", "25"],
+                topic: "Community Service Credits ($25/hr)",
+                answer: "During a Metamorphosis pause, borrowers can log verified local community service or mentoring hours. Each approved hour credits $25 directly toward reducing their remaining loan balance—keeping trust and momentum alive without cash pressure."
+            }
+        ];
+
+        function showHelperResponse(topic, text) {
+            document.getElementById("ai-helper-topic").innerText = topic;
+            document.getElementById("ai-helper-text").innerHTML = text;
+        }
+
+        function askPresetQuestion(question) {
+            document.getElementById("ai-helper-input").value = question;
+            answerHelperQuery(question);
+        }
+
+        function handleHelperQuestion(e) {
+            e.preventDefault();
+            const q = document.getElementById("ai-helper-input").value.trim();
+            if (!q) return;
+            answerHelperQuery(q);
+        }
+
+        function answerHelperQuery(question) {
+            const qLower = question.toLowerCase();
+            let bestMatch = null;
+            let bestScore = 0;
+
+            for (const entry of HELPER_KB) {
+                let score = 0;
+                for (const kw of entry.keywords) {
+                    if (qLower.includes(kw)) score++;
+                }
+                if (score > bestScore) {
+                    bestScore = score;
+                    bestMatch = entry;
+                }
+            }
+
+            if (bestMatch && bestScore > 0) {
+                showHelperResponse(bestMatch.topic, bestMatch.answer);
+            } else {
+                showHelperResponse(
+                    "Direct Founder Answer",
+                    "Great question! SymbioTrust AI is an active-build adaptive lending platform that lets lenders pause interest at 0% during emergencies so loans don't turn into bad defaults. For specific details on <strong>\"" +
+                    question.replace(/</g, "&lt;").replace(/>/g, "&gt;") +
+                    "\"</strong>, feel free to email <strong>founder@symbiotrustai.com</strong> directly."
+                );
+            }
+        }
 
         function copyFounderEmail() {
             navigator.clipboard.writeText("founder@symbiotrustai.com");
